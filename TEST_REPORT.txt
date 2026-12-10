@@ -1,0 +1,29 @@
+Actual local execution on Python 3.13.5
+test_bad_id (test_pagination.UtilityTests.test_bad_id) ... ok
+test_boolean (test_pagination.UtilityTests.test_boolean) ... ok
+test_changing_total (test_pagination.UtilityTests.test_changing_total) ... ok
+test_complete (test_pagination.UtilityTests.test_complete) ... ok
+test_duplicate (test_pagination.UtilityTests.test_duplicate) ... ok
+test_duplicate_offset (test_pagination.UtilityTests.test_duplicate_offset) ... ok
+test_empty (test_pagination.UtilityTests.test_empty) ... ok
+test_missing (test_pagination.UtilityTests.test_missing) ... ok
+test_offset (test_pagination.UtilityTests.test_offset) ... ok
+test_short_last (test_pagination.UtilityTests.test_short_last) ... ok
+test_short_page (test_pagination.UtilityTests.test_short_page) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.000s
+
+OK
+
+CLI command: python pagination.py examples/input.json
+Exit: 0
+{
+  "observed_records": 4,
+  "unique_records": 4,
+  "duplicate_ids": [],
+  "missing_page_count": 0,
+  "inconsistent_totals": false,
+  "page_length_mismatch_offsets": [],
+  "complete": true
+}

@@ -1,0 +1,9 @@
+{
+  "observed_records": 4,
+  "unique_records": 4,
+  "duplicate_ids": [],
+  "missing_page_count": 0,
+  "inconsistent_totals": false,
+  "page_length_mismatch_offsets": [],
+  "complete": true
+}

@@ -1,0 +1,21 @@
+{
+  "page_size": 2,
+  "pages": [
+    {
+      "offset": 0,
+      "total": 4,
+      "ids": [
+        "job-1",
+        "job-2"
+      ]
+    },
+    {
+      "offset": 2,
+      "total": 4,
+      "ids": [
+        "job-3",
+        "job-4"
+      ]
+    }
+  ]
+}
